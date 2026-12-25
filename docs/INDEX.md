@@ -1,3 +1,3 @@
-## Dokumentasi
+## Documents
 
-Lihat daftar dokumentasi di: `docs/INDEX.md`
+- Project Purpose (`project-purpose.md`)
