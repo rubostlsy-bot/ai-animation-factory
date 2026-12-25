@@ -6,3 +6,4 @@
 - claude/ : Sistem kerja Claude.
 - prompts/ : Kumpulan prompt yang digunakan dalam proyek.
 - assets/ : Seluruh aset proyek (karakter, lingkungan, properti, referensi, dan logo).
+- stories/ : Seluruh dokumen cerita proyek.
