@@ -6,4 +6,4 @@ Dokumen ini berisi daftar seluruh prompt dalam AI Animation Factory.
 
 ## Prompts
 
-Belum ada prompt.
+- Repository Understanding (`repository-understanding.md`)
