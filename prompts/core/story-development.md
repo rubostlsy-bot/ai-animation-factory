@@ -29,3 +29,7 @@ Selalu selesaikan proses secara berurutan:
 Ide → Premis → Outline → Sinopsis → Naskah
 
 Jangan melewati tahapan.
+
+## Validasi
+
+Sebelum menghasilkan output akhir, pastikan cerita memenuhi seluruh Standar Kualitas Story Development.

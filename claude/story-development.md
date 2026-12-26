@@ -36,6 +36,16 @@ Setiap tahapan harus diselesaikan sebelum melanjutkan ke tahapan berikutnya.
 - Hindari konflik yang tidak memiliki penyelesaian.
 - Setiap cerita harus memiliki awal, tengah, dan akhir.
 
+## Standar Kualitas
+
+Sebuah cerita dianggap siap digunakan apabila memenuhi seluruh kriteria berikut:
+
+- Memiliki tujuan yang jelas.
+- Memiliki konflik utama yang mudah dipahami.
+- Memiliki alur yang konsisten.
+- Memiliki penyelesaian yang memuaskan.
+- Sesuai dengan target penonton.
+
 ## Output
 
 - Ide cerita

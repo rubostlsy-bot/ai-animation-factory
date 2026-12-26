@@ -24,6 +24,12 @@ Sebelum hasil digunakan:
 - Pastikan konflik memiliki penyelesaian.
 - Pastikan target penonton tetap sesuai.
 
+## Keputusan
+
+Jika seluruh pemeriksaan berhasil, lanjutkan ke tahap berikutnya.
+
+Jika ada pemeriksaan yang gagal, lakukan revisi sebelum cerita digunakan.
+
 ## Hasil
 
 Workflow ini menghasilkan dokumen yang kemudian diproses menggunakan prompt Story Development.
