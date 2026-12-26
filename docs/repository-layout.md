@@ -11,5 +11,6 @@ Dokumen ini menjelaskan susunan folder utama AI Animation Factory.
 - prompts/
 - assets/
 - stories/
+- characters/
 
 Dokumen ini akan diperbarui setiap kali ada folder utama baru.
