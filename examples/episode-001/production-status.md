@@ -5,10 +5,10 @@
 | Story | Completed |
 | Character | Completed |
 | World | Completed |
-| Storyboard | Ready |
-| Assets | Pending |
+| Storyboard | Completed |
+| Assets | In Progress |
 | Animation | Pending |
 
 ## Ringkasan
 
-Story, Character, dan World telah selesai dan saling konsisten. Episode 001 siap memasuki tahap Storyboard.
+Episode 001 telah menyelesaikan milestone Storyboard dan siap memasuki tahap pembuatan aset.
