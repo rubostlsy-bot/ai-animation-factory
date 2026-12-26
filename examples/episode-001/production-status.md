@@ -6,9 +6,9 @@
 | Character | Completed |
 | World | Completed |
 | Storyboard | Completed |
-| Assets | In Progress |
-| Animation | Pending |
+| Assets | Completed |
+| Animation | Ready |
 
 ## Ringkasan
 
-Episode 001 telah menyelesaikan milestone Storyboard dan siap memasuki tahap pembuatan aset.
+Episode 001 telah memiliki spesifikasi aset yang siap digunakan pada tahap pembuatan prompt AI. Status Assets Completed berarti spesifikasinya selesai; file gambar belum dibuat.
