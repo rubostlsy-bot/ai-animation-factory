@@ -2,7 +2,7 @@
 
 ## Daftar Skill
 
-- [ ] Story Development
+- [ ] Story Development (`story-development.md`)
 - [ ] Character Development
 - [ ] World Building
 - [ ] Storyboard Planning
