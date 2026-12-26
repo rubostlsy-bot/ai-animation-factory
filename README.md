@@ -43,3 +43,5 @@ Repository ini menyediakan template resmi untuk artefak produksi, misalnya `stor
 ## Production Orchestrator
 
 Production Orchestrator (`claude/PRODUCTION_ORCHESTRATOR.md`) adalah panduan untuk mengeksekusi pipeline produksi.
+
+Repository ini juga menyediakan contoh pipeline produksi lengkap di `docs/production-demo.md`.

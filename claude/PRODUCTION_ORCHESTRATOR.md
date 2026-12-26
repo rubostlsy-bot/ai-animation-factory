@@ -24,3 +24,7 @@ Dokumen ini menjelaskan urutan eksekusi skill dalam AI Animation Factory.
 ## Hasil
 
 Pipeline produksi dapat dijalankan secara konsisten.
+
+## Contoh
+
+Lihat `docs/production-demo.md` sebagai contoh sederhana penggunaan Production Orchestrator.
