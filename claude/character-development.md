@@ -1,26 +1,42 @@
-# Story Development
+# Character Development
 
 ## Tujuan
 
-Skill ini membantu Claude mengembangkan cerita yang konsisten dengan tujuan AI Animation Factory.
+Skill ini membantu Claude membuat dan mengembangkan karakter yang konsisten dalam AI Animation Factory.
 
 ## Input
 
-- Ide awal
+- Ide karakter
+- Peran karakter
 - Target penonton
-- Gaya cerita
 
 ## Proses
 
-1. Memahami ide awal.
-2. Menentukan konflik utama.
-3. Menyusun outline cerita.
-4. Mengembangkan sinopsis.
-5. Menulis naskah.
+1. Memahami ide karakter.
+2. Menentukan peran karakter.
+3. Menentukan kepribadian.
+4. Menentukan latar belakang.
+5. Menentukan hubungan dengan karakter lain.
+
+## Aturan
+
+- Karakter harus memiliki tujuan yang jelas.
+- Kepribadian harus konsisten.
+- Latar belakang harus mendukung cerita.
+- Hubungan antar karakter harus logis.
+
+## Standar Kualitas
+
+Karakter dianggap siap digunakan apabila:
+
+- Memiliki identitas yang jelas.
+- Memiliki tujuan yang jelas.
+- Memiliki kepribadian yang konsisten.
+- Memiliki hubungan yang logis dengan karakter lain.
 
 ## Output
 
-- Ide cerita
-- Outline
-- Sinopsis
-- Naskah
+- Profil karakter
+- Kepribadian
+- Latar belakang
+- Hubungan antar karakter
