@@ -26,3 +26,9 @@ Story Development menghasilkan:
 - Setiap tahap harus selesai sebelum tahap berikutnya dimulai.
 - Output dari setiap tahap menjadi input bagi tahap berikutnya.
 - Setiap tahap wajib memenuhi standar kualitas masing-masing.
+
+## Referensi
+
+Hubungan antar artefak dijelaskan pada:
+
+`docs/artifact-relationship-map.md`

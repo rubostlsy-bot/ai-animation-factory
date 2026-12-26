@@ -67,3 +67,5 @@ Document everything.
 AI Animation Factory menggunakan pipeline produksi yang terdokumentasi pada:
 
 `docs/production-pipeline.md`
+
+Proyek ini menggunakan Artifact Relationship Map (`docs/artifact-relationship-map.md`) sebagai referensi hubungan antar hasil setiap tahap produksi.
