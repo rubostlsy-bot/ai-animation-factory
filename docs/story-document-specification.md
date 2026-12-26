@@ -24,3 +24,9 @@ Dokumen ini mendefinisikan struktur standar hasil Story Development.
 ### 6. Catatan Revisi
 
 Digunakan untuk mencatat perubahan pada cerita.
+
+## Template
+
+Template resmi berada pada:
+
+`stories/STORY_DOCUMENT_TEMPLATE.md`

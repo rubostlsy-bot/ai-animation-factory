@@ -35,3 +35,7 @@ Membangun sistem produksi animasi yang terstruktur, terdokumentasi, dan dapat di
 ## Production Pipeline
 
 Repository ini menggunakan Production Pipeline sebagai alur utama pengembangan. Detailnya ada di `docs/production-pipeline.md`.
+
+## Template Artefak
+
+Repository ini menyediakan template resmi untuk artefak produksi, misalnya `stories/STORY_DOCUMENT_TEMPLATE.md`.
