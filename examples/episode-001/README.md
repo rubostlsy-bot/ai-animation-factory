@@ -6,7 +6,7 @@ Menjadi episode pertama yang dikerjakan melalui pipeline produksi AI Animation F
 
 ## Status
 
-Draft
+Siap masuk Storyboard
 
 ## Daftar Dokumen Episode
 

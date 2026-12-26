@@ -10,4 +10,4 @@ _Belum diisi._
 
 ## Status
 
-Belum Mulai
+Ready

@@ -14,4 +14,4 @@ _Belum diisi._
 
 ## Status
 
-Belum Mulai
+Pending
