@@ -53,6 +53,10 @@ Sebuah cerita dianggap siap digunakan apabila memenuhi seluruh kriteria berikut:
 - Sinopsis
 - Naskah
 
+## Artefak
+
+Output Story Development harus mengikuti Story Document Specification.
+
 ## Referensi
 
 - Workflow: `workflows/story-development-workflow.md`

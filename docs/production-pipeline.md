@@ -15,6 +15,12 @@ Dokumen ini menjelaskan urutan proses produksi dalam AI Animation Factory.
 7. Review
 8. Final Output
 
+## Artefak
+
+Story Development menghasilkan:
+
+- Story Document
+
 ## Prinsip
 
 - Setiap tahap harus selesai sebelum tahap berikutnya dimulai.

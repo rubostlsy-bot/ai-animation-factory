@@ -1,0 +1,26 @@
+# Story Document Specification
+
+## Tujuan
+
+Dokumen ini mendefinisikan struktur standar hasil Story Development.
+
+## Struktur
+
+### 1. Informasi Umum
+
+- Judul
+- Genre
+- Target Penonton
+- Tema
+
+### 2. Premis
+
+### 3. Outline
+
+### 4. Sinopsis
+
+### 5. Naskah
+
+### 6. Catatan Revisi
+
+Digunakan untuk mencatat perubahan pada cerita.
