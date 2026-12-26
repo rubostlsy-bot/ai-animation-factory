@@ -18,6 +18,16 @@ Skill ini membantu Claude mengembangkan cerita yang konsisten dengan tujuan AI A
 4. Mengembangkan sinopsis.
 5. Menulis naskah.
 
+## Tahapan Pengembangan Cerita
+
+1. Ide
+2. Premis
+3. Outline
+4. Sinopsis
+5. Naskah
+
+Setiap tahapan harus diselesaikan sebelum melanjutkan ke tahapan berikutnya.
+
 ## Aturan
 
 - Cerita harus sesuai dengan target penonton.

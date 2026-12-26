@@ -15,6 +15,15 @@ Workflow ini menjelaskan urutan penggunaan skill Story Development.
 7. Kembangkan menjadi naskah.
 8. Lakukan pemeriksaan kualitas sebelum hasil digunakan.
 
+## Pemeriksaan
+
+Sebelum hasil digunakan:
+
+- Pastikan setiap tahapan sudah selesai.
+- Pastikan alur cerita konsisten.
+- Pastikan konflik memiliki penyelesaian.
+- Pastikan target penonton tetap sesuai.
+
 ## Hasil
 
 Workflow ini menghasilkan dokumen yang kemudian diproses menggunakan prompt Story Development.

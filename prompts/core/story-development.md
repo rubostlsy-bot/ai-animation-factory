@@ -21,3 +21,11 @@ Berdasarkan ide awal yang diberikan:
 - Outline
 - Sinopsis
 - Naskah
+
+## Catatan
+
+Selalu selesaikan proses secara berurutan:
+
+Ide → Premis → Outline → Sinopsis → Naskah
+
+Jangan melewati tahapan.
