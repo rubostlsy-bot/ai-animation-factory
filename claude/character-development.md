@@ -40,3 +40,9 @@ Karakter dianggap siap digunakan apabila:
 - Kepribadian
 - Latar belakang
 - Hubungan antar karakter
+
+## Integrasi
+
+Character Development menghasilkan karakter yang akan digunakan oleh Story Development.
+
+Setiap perubahan karakter harus tetap menjaga konsistensi terhadap cerita yang sedang dikembangkan.

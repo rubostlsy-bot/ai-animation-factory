@@ -57,3 +57,9 @@ Sebuah cerita dianggap siap digunakan apabila memenuhi seluruh kriteria berikut:
 
 - Workflow: `workflows/story-development-workflow.md`
 - Prompt: `../prompts/core/story-development.md`
+
+## Integrasi
+
+Story Development menggunakan hasil dari Character Development untuk menjaga konsistensi karakter sepanjang cerita.
+
+Karakter yang digunakan dalam cerita harus berasal dari proses Character Development.

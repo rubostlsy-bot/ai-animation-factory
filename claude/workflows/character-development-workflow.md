@@ -28,3 +28,7 @@ Jika ada pemeriksaan yang gagal, lakukan revisi.
 ## Hasil
 
 Workflow ini menghasilkan dokumen karakter yang siap digunakan dalam pengembangan cerita.
+
+## Integrasi
+
+Karakter yang telah lolos pemeriksaan kualitas siap digunakan oleh Story Development.
