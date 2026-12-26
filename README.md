@@ -39,3 +39,7 @@ Repository ini menggunakan Production Pipeline sebagai alur utama pengembangan. 
 ## Template Artefak
 
 Repository ini menyediakan template resmi untuk artefak produksi, misalnya `stories/STORY_DOCUMENT_TEMPLATE.md`.
+
+## Production Orchestrator
+
+Production Orchestrator (`claude/PRODUCTION_ORCHESTRATOR.md`) adalah panduan untuk mengeksekusi pipeline produksi.

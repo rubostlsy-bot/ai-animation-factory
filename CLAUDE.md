@@ -15,3 +15,7 @@ Baca dokumen berikut secara berurutan:
 5. claude/WORKFLOW.md
 
 Setelah memahami dokumen tersebut, gunakan dokumentasi lain sesuai kebutuhan.
+
+## Proses Produksi
+
+Proses produksi mengikuti `claude/PRODUCTION_ORCHESTRATOR.md`.
