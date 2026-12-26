@@ -7,3 +7,4 @@ Dokumen ini berisi daftar seluruh prompt dalam AI Animation Factory.
 ## Prompts
 
 - Repository Understanding (`core/repository-understanding.md`)
+- Story Development (`core/story-development.md`)
