@@ -59,3 +59,11 @@ Bahasa Indonesia
 Build once.
 Improve continuously.
 Document everything.
+
+---
+
+## Production Pipeline
+
+AI Animation Factory menggunakan pipeline produksi yang terdokumentasi pada:
+
+`docs/production-pipeline.md`
