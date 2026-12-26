@@ -14,3 +14,7 @@ Workflow ini menjelaskan urutan penggunaan skill Story Development.
 6. Buat sinopsis.
 7. Kembangkan menjadi naskah.
 8. Lakukan pemeriksaan kualitas sebelum hasil digunakan.
+
+## Hasil
+
+Workflow ini menghasilkan dokumen yang kemudian diproses menggunakan prompt Story Development.

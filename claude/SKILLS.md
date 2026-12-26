@@ -2,7 +2,7 @@
 
 ## Daftar Skill
 
-- [ ] Story Development (`story-development.md`)
+- [ ] Story Development (`story-development.md`) ✅ Workflow tersedia
 - [ ] Character Development (`character-development.md`)
 - [ ] World Building
 - [ ] Storyboard Planning

@@ -32,3 +32,8 @@ Skill ini membantu Claude mengembangkan cerita yang konsisten dengan tujuan AI A
 - Outline
 - Sinopsis
 - Naskah
+
+## Referensi
+
+- Workflow: `workflows/story-development-workflow.md`
+- Prompt: `../prompts/core/story-development.md`
