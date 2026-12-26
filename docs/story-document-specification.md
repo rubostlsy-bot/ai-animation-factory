@@ -30,3 +30,7 @@ Digunakan untuk mencatat perubahan pada cerita.
 Template resmi berada pada:
 
 `stories/STORY_DOCUMENT_TEMPLATE.md`
+
+## Contoh
+
+Tersedia contoh implementasi Story Document pada `stories/STORY_DOCUMENT_EXAMPLE.md` untuk membantu penggunaan template.

@@ -33,3 +33,11 @@
 - Versi:
 - Tanggal:
 - Perubahan:
+
+---
+
+## Referensi
+
+Contoh penggunaan template tersedia pada:
+
+`STORY_DOCUMENT_EXAMPLE.md`
