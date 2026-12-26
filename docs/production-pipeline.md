@@ -32,3 +32,7 @@ Story Development menghasilkan:
 Hubungan antar artefak dijelaskan pada:
 
 `docs/artifact-relationship-map.md`
+
+## Production Package
+
+Output akhir pipeline dikumpulkan dalam satu Production Package.

@@ -28,3 +28,7 @@ Pipeline produksi dapat dijalankan secara konsisten.
 ## Contoh
 
 Lihat `docs/production-demo.md` sebagai contoh sederhana penggunaan Production Orchestrator.
+
+## Output Akhir
+
+Setelah seluruh tahapan selesai, semua artefak digabungkan menjadi satu Production Package.
