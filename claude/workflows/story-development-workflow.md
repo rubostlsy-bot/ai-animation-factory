@@ -24,6 +24,7 @@ Sebelum hasil digunakan:
 - Pastikan alur cerita konsisten.
 - Pastikan konflik memiliki penyelesaian.
 - Pastikan target penonton tetap sesuai.
+- Pastikan seluruh karakter telah lolos Character Development.
 
 ## Keputusan
 

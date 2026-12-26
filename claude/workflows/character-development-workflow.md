@@ -18,6 +18,7 @@ Workflow ini menjelaskan urutan penggunaan skill Character Development.
 - Pastikan identitas karakter jelas.
 - Pastikan kepribadian konsisten.
 - Pastikan hubungan antar karakter logis.
+- Pastikan karakter siap digunakan dalam Story Development.
 
 ## Keputusan
 

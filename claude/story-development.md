@@ -63,3 +63,9 @@ Sebuah cerita dianggap siap digunakan apabila memenuhi seluruh kriteria berikut:
 Story Development menggunakan hasil dari Character Development untuk menjaga konsistensi karakter sepanjang cerita.
 
 Karakter yang digunakan dalam cerita harus berasal dari proses Character Development.
+
+## Ketergantungan
+
+Story Development memerlukan karakter yang telah selesai dikembangkan melalui Character Development.
+
+Jika karakter belum tersedia atau belum memenuhi standar kualitas, proses pengembangan cerita tidak boleh dilanjutkan.

@@ -46,3 +46,7 @@ Karakter dianggap siap digunakan apabila:
 Character Development menghasilkan karakter yang akan digunakan oleh Story Development.
 
 Setiap perubahan karakter harus tetap menjaga konsistensi terhadap cerita yang sedang dikembangkan.
+
+## Ketergantungan
+
+Character Development harus selesai sebelum Story Development mulai menyusun cerita yang menggunakan karakter tersebut.
