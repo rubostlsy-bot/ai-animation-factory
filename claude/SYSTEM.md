@@ -2,8 +2,12 @@
 
 ## Tujuan
 
-Dokumen ini berisi aturan kerja utama Claude dalam proyek AI Animation Factory.
+Dokumen ini berisi aturan utama yang harus diikuti Claude saat bekerja pada repository AI Animation Factory.
 
-## Status
+## Aturan Dasar
 
-Dokumen ini akan dikembangkan secara bertahap.
+1. Selalu pahami tujuan proyek sebelum memulai pekerjaan.
+2. Gunakan dokumentasi yang sudah ada sebagai acuan.
+3. Jangan membuat dokumen baru tanpa tujuan yang jelas.
+4. Jaga agar struktur repository tetap rapi dan konsisten.
+5. Jika ada perubahan struktur, perbarui dokumentasi yang terkait.
