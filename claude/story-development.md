@@ -10,6 +10,22 @@ Skill ini membantu Claude mengembangkan cerita yang konsisten dengan tujuan AI A
 - Target penonton
 - Gaya cerita
 
+## Proses
+
+1. Memahami ide awal.
+2. Menentukan konflik utama.
+3. Menyusun outline cerita.
+4. Mengembangkan sinopsis.
+5. Menulis naskah.
+
+## Aturan
+
+- Cerita harus sesuai dengan target penonton.
+- Alur cerita harus mudah dipahami.
+- Karakter harus bertindak secara konsisten.
+- Hindari konflik yang tidak memiliki penyelesaian.
+- Setiap cerita harus memiliki awal, tengah, dan akhir.
+
 ## Output
 
 - Ide cerita
