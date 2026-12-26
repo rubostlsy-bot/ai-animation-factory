@@ -41,6 +41,20 @@ Karakter dianggap siap digunakan apabila:
 - Latar belakang
 - Hubungan antar karakter
 
+## Struktur Profil Karakter
+
+Setiap karakter minimal harus memiliki informasi berikut:
+
+- Nama
+- Peran
+- Tujuan
+- Kepribadian
+- Latar Belakang
+- Kekuatan
+- Kelemahan
+- Motivasi
+- Hubungan dengan Karakter Lain
+
 ## Integrasi
 
 Character Development menghasilkan karakter yang akan digunakan oleh Story Development.

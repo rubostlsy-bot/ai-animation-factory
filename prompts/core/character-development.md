@@ -20,3 +20,7 @@ Berdasarkan ide karakter yang diberikan:
 - Kepribadian
 - Latar belakang
 - Hubungan antar karakter
+
+## Format Output
+
+Hasil Character Development harus mengikuti Struktur Profil Karakter yang telah ditetapkan.
